@@ -1,1 +1,38 @@
-{}
+{
+  "COMMENT": "➡️➡️➡️➡️➡️ replace {{your-user}} with the your own user ⬅️⬅️⬅️⬅️⬅️⬅️",
+  "outputStyle": "writing",
+  "claudeMdExcludes": ["/Users/{{your-user}}/.claude/CLAUDE.md"],
+  "permissions": {
+    "allow": [
+      "Bash(uv:*)",
+      "Bash(make:*)",
+      "Bash(docker:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git show:*)",
+      "Bash(git check-ignore:*)",
+      "Bash(git ls-files:*)",
+      "Bash(mkdir:*)",
+      "Bash(mv:*)",
+      "Bash(cp:*)",
+      "Bash(ln:*)",
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(head:*)",
+      "Bash(tail:*)",
+      "Bash(sed:*)",
+      "Bash(awk:*)",
+      "Bash(grep:*)",
+      "Bash(find:*)",
+      "Bash(wc:*)",
+      "Bash(sort:*)",
+      "Bash(diff:*)",
+      "Bash(echo:*)",
+      "Bash(printf:*)",
+      "Bash(python3:*)",
+      "Bash(curl:*)",
+      "Bash(jq:*)"
+    ]
+  }
+}
